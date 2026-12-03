@@ -22,7 +22,7 @@
 ## 제품
 
 <p align="center">
-  <img src="docs/images/scoreboard3.jpg" alt="전광판 화면, 스마트폰 컨트롤러, Raspberry Pi 보드를 함께 구성한 모습" width="560">
+  <img src="docs/images/scoreboard3.jpg?v=cea1ee9bba9e" alt="전광판 화면, 스마트폰 컨트롤러, Raspberry Pi 보드를 함께 구성한 모습" width="560">
 </p>
 
 전광판 화면, 스마트폰 컨트롤러, Raspberry Pi 보드를 함께 연결한 실제 구성입니다.

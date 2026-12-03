@@ -22,7 +22,7 @@
 ## Product
 
 <p align="center">
-  <img src="docs/images/scoreboard3.jpg" alt="Scoreboard display, phone controller, and Raspberry Pi board together" width="560">
+  <img src="docs/images/scoreboard3.jpg?v=cea1ee9bba9e" alt="Scoreboard display, phone controller, and Raspberry Pi board together" width="560">
 </p>
 
 The physical setup: a scoreboard display, phone controller, and Raspberry Pi board connected together.
